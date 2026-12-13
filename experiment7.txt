@@ -1,0 +1,10 @@
+shreyas@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git tag v1.0 HEAD
+$ git tag
+v1.0
+
+shreyas@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git push origin v1.0
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/shreyas/MyGitExperiments.git
+ * [new tag]         v1.0 -> v1.0

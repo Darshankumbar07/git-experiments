@@ -1,0 +1,7 @@
+shreyas@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git log -n 5 --oneline
+7a8b9c0 (HEAD -> master) Commit C: Finalize module
+6f7a8b9 Commit B: Add validation
+5e6f7a8 Commit A: Initial setup
+4d5e6f7 Merge feature-branch into master by shreyas
+2b3c4d5 Added feature update

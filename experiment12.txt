@@ -1,0 +1,10 @@
+shreyas@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git revert 7a8b9c0 --no-edit
+[master 8b9c0d1] Revert "Commit C: Finalize module"
+ Author: shreyas <shreyasraikar02@gmail.com>
+ Date: Sat Dec 12 20:20:00 2026 +0530
+ 1 file changed, 2 deletions(-)
+
+shreyas@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git reset --hard 5e6f7a8
+HEAD is now at 5e6f7a8 Commit A: Initial setup
